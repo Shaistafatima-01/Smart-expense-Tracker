@@ -1,0 +1,72 @@
+[
+    {
+        "id": "37473744-d0b4-4e9c-8292-945d50f7dd93",
+        "description": "Lunch",
+        "amount": 250.0,
+        "date": "2026-11-20",
+        "category": "Uncategorized"
+    },
+    {
+        "id": "94b38625-4112-4a3a-aa3d-0a1a4a7e932c",
+        "description": "Bus",
+        "amount": 40.0,
+        "date": "2026-11-21",
+        "category": "Uncategorized"
+    },
+    {
+        "id": "f64cae3e-e0e3-43cc-93a0-1f0a99dafb82",
+        "description": "Coffee",
+        "amount": 80.0,
+        "date": "2026-11-22",
+        "category": "Uncategorized"
+    },
+    {
+        "id": "EXP004",
+        "description": "Khana",
+        "amount": 50000.0,
+        "category": "Retail",
+        "date": "2026-11-23"
+    },
+    {
+        "id": "6e83d7ce-f5af-4c0e-b473-0c669892ede4",
+        "description": "shopping",
+        "amount": 500.0,
+        "category": "Retail",
+        "date": "2026-11-23"
+    },
+    {
+        "id": "41c6d4c6-c5db-484f-a61f-844fbe1cf0f2",
+        "description": "shopping",
+        "amount": 500.0,
+        "category": "Retail",
+        "date": "2026-11-23"
+    },
+    {
+        "id": "44ce64c1-c0f4-4ed5-95dc-ea46f98c8065",
+        "description": "food",
+        "amount": 5000.0,
+        "category": "food",
+        "date": "2026-11-23"
+    },
+    {
+        "id": "c6468f25-8c32-44a2-a9ee-385951b40d31",
+        "description": "med",
+        "amount": 400.0,
+        "category": "medicine",
+        "date": "2026-11-23"
+    },
+    {
+        "id": "16882724-19fd-41e9-89cf-b037b6f58094",
+        "description": "aiiyashi",
+        "amount": 10000000.0,
+        "category": "Yeah",
+        "date": "2026-11-25"
+    },
+    {
+        "id": "4880f9be-292a-4d18-9532-ba934de4662f",
+        "description": "food",
+        "amount": 27.0,
+        "category": "food",
+        "date": "2026-11-26"
+    }
+]
